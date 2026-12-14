@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Crow Valeting &amp; Detailing — Mobile Car &amp; Bike Detailing, Mansfield</title>
+<meta name="description" content="Crow Valeting &amp; Detailing — professional mobile car and motorbike valeting and detailing in Mansfield and 20 miles around. Fully insured, 7 days a week, ceramic coating specialists. Book your slot." />
+<meta name="theme-color" content="#0b0b0d" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --ink:#0b0b0d; --ink2:#131317; --card:#17171c; --line:rgba(255,255,255,.1);
+    --fog:#f4f4f6; --muted:#a6a6b0; --muted2:#787884;
+    --red:#e5384a; --red-d:#c22437; --glow:rgba(229,56,74,.28);
+    --rad:16px; --rad-lg:24px; --max:1200px; --shadow:0 30px 70px -30px rgba(0,0,0,.7);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--ink);color:var(--fog);font-family:"Inter",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Archivo",sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;text-transform:none}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+  .kicker{font-family:"Archivo";font-weight:700;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--red)}
+
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Archivo";font-weight:700;font-size:.92rem;letter-spacing:.02em;padding:.95em 1.7em;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,box-shadow .25s}
+  .btn-red{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff;box-shadow:0 12px 26px -16px rgba(0,0,0,.7)}
+  .btn-red:hover{transform:translateY(-3px);box-shadow:0 18px 34px -16px rgba(0,0,0,.75)}
+  .btn-ghost{background:rgba(255,255,255,.04);color:var(--fog);border-color:var(--line)}
+  .btn-ghost:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}
+
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(11,11,13,.72);backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(11,11,13,.94)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:.6rem}
+  .brand .logo{width:38px;height:38px;flex:none}
+  .brand .bt{display:flex;flex-direction:column;line-height:1}
+  .brand .bt b{font-family:"Archivo";font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .brand .bt span{font-family:"Archivo";font-weight:600;font-size:.56rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  nav.links{display:flex;gap:2rem;align-items:center}
+  nav.links a{font-size:.9rem;color:var(--muted);font-weight:500;transition:color .2s}
+  nav.links a:hover{color:var(--fog)}
+  .nav-cta{display:flex;align-items:center;gap:1rem}
+  .nav-phone{font-family:"Archivo";font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:.4rem}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;color:var(--fog);align-items:center;justify-content:center}
+  @media(max-width:900px){nav.links{display:none}.nav-phone span{display:none}.burger{display:flex}}
+
+  .hero{position:relative;min-height:92vh;display:flex;align-items:center;padding:100px 0 60px;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url("assets/hero.jpg") center 30%/cover no-repeat}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,13,.96) 0%,rgba(11,11,13,.72) 48%,rgba(11,11,13,.45) 100%),linear-gradient(0deg,var(--ink),transparent 60%)}
+  .hero-in{position:relative;z-index:2;max-width:680px}
+  .hero h1{font-size:clamp(2.6rem,6.6vw,5.1rem);font-weight:900;margin:.6rem 0 1.1rem;letter-spacing:-.03em}
+  .hero h1 em{font-style:normal;color:var(--red)}
+  .hero p.lead{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--muted);max-width:48ch;margin-bottom:2rem}
+  .hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+  .hero-meta{display:flex;gap:1.7rem;margin-top:2.4rem;flex-wrap:wrap}
+  .hero-meta .m b{font-family:"Archivo";font-weight:800;font-size:1.4rem;display:block;line-height:1}
+  .hero-meta .m span{font-size:.76rem;color:var(--muted2)}
+  .hero-meta .m .r{color:var(--red)}
+
+  /* urgency band */
+  .urg{background:linear-gradient(90deg,var(--red-d),var(--red));color:#fff}
+  .urg .wrap{display:flex;align-items:center;justify-content:center;gap:1.4rem;flex-wrap:wrap;padding:14px 0;text-align:center}
+  .urg .ut{font-family:"Archivo";font-weight:700;font-size:.92rem;letter-spacing:.02em}
+  .urg .cd{display:flex;gap:.5rem}
+  .urg .cd .u{background:rgba(0,0,0,.25);border-radius:10px;padding:.3rem .6rem;min-width:52px;text-align:center;font-family:"Archivo";font-weight:800}
+  .urg .cd .u b{font-size:1.2rem;display:block;line-height:1}
+  .urg .cd .u span{font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+  .urg .btn{background:#fff;color:var(--red-d);padding:.6em 1.2em}
+
+  section{padding:clamp(70px,9vw,118px) 0}
+  .sec-head{max-width:640px;margin-bottom:3rem}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900;margin:.7rem 0 1rem}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--rad-lg);padding:2rem 1.8rem;transition:transform .35s,border-color .35s;position:relative;overflow:hidden}
+  .svc::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 200px at 80% -20%,rgba(229,56,74,.14),transparent);opacity:0;transition:opacity .4s}
+  .svc:hover{transform:translateY(-6px);border-color:rgba(229,56,74,.45)}.svc:hover::before{opacity:1}
+  .svc .ic{width:48px;height:48px;border-radius:12px;background:rgba(229,56,74,.12);display:flex;align-items:center;justify-content:center;margin-bottom:1.1rem;color:var(--red)}
+  .svc h3{font-size:1.25rem;font-weight:800;margin-bottom:.4rem}
+  .svc p{color:var(--muted);font-size:.93rem}
+
+  /* ceramic feature */
+  .feature{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  @media(max-width:860px){.feat-grid{grid-template-columns:1fr}}
+  .feat-img{border-radius:var(--rad-lg);overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line)}
+  .feat-img img{width:100%;height:100%;object-fit:cover}
+  .feature h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;margin:.6rem 0 1rem}
+  .feature p{color:var(--muted);margin-bottom:1rem}
+  .feature ul{list-style:none;display:flex;flex-direction:column;gap:.8rem;margin-top:1.2rem}
+  .feature li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem}
+  .feature li svg{color:var(--red);flex:none;margin-top:3px}
+
+  /* booking */
+  .book{background:linear-gradient(180deg,var(--ink2),var(--ink))}
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start}
+  @media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+  .book-form{background:var(--card);border:1px solid var(--line);border-radius:var(--rad-lg);padding:clamp(1.6rem,3vw,2.4rem);box-shadow:var(--shadow)}
+  .fld{margin-bottom:1rem}
+  .fld label{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted2);margin-bottom:.4rem;font-family:"Archivo";font-weight:600}
+  .fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;color:var(--fog);font-family:inherit;font-size:.95rem;transition:border-color .2s}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--red)}
+  .fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23e5384a' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+  .fld select option{color:#111}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{display:none;background:rgba(229,56,74,.1);border:1px solid rgba(229,56,74,.45);border-radius:12px;padding:1rem;color:#ff8f9b;font-size:.9rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+  .book-copy .ci{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.3rem}
+  .book-copy .ci .ic{flex:none;width:46px;height:46px;border-radius:13px;background:rgba(229,56,74,.12);color:var(--red);display:flex;align-items:center;justify-content:center}
+  .book-copy .ci b{display:block;font-family:"Archivo";font-weight:700;font-size:.92rem}
+  .book-copy .ci a,.book-copy .ci span{color:var(--muted);font-size:.92rem}
+  .book-copy .ci a:hover{color:var(--red)}
+  .slots{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1.3rem 1.5rem;margin-top:1rem}
+  .slots .sh{font-family:"Archivo";font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2);margin-bottom:.8rem}
+  .slots .bar{height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden;margin:.6rem 0}
+  .slots .bar i{display:block;height:100%;width:70%;background:linear-gradient(90deg,var(--red),var(--red-d));border-radius:8px}
+  .slots p{font-size:.84rem;color:var(--muted)}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:720px){.gal{grid-template-columns:1fr 1fr}}
+  .gal figure{border-radius:var(--rad);overflow:hidden;aspect-ratio:1;background:var(--card);border:1px solid var(--line)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .gal figure:hover img{transform:scale(1.07)}
+
+  footer{background:var(--ink);border-top:1px solid var(--line);padding:3.2rem 0 2rem}
+  .f-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2.2rem}
+  .f-top p{max-width:32ch;margin-top:.8rem;font-size:.9rem;color:var(--muted)}
+  .f-social{display:flex;gap:.7rem;margin-top:1rem}
+  .f-social a{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);transition:all .2s}
+  .f-social a:hover{color:var(--red);border-color:var(--red);transform:translateY(-3px)}
+  .f-cols{display:flex;gap:3rem;flex-wrap:wrap}
+  .f-col h5{font-family:"Archivo";font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2);margin-bottom:.9rem}
+  .f-col a,.f-col span{display:block;color:var(--muted);font-size:.9rem;margin-bottom:.5rem}
+  .f-col a:hover{color:var(--fog)}
+  .f-bottom{border-top:1px solid var(--line);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--muted2);font-size:.8rem}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+
+  .msheet{position:fixed;inset:0;z-index:70;background:rgba(11,11,13,.98);backdrop-filter:blur(10px);display:none;flex-direction:column;padding:2rem clamp(20px,6vw,40px)}
+  .msheet.on{display:flex}
+  .msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .msheet nav{display:flex;flex-direction:column;gap:.3rem;margin-top:2rem}
+  .msheet nav a{font-family:"Archivo";font-weight:800;font-size:1.5rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .mclose{background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--fog);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Crow Valeting & Detailing — home">
+      <svg class="logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#131317" stroke="#e5384a" stroke-width="1.5"/><path d="M14 28c4-2 7-6 10-6s6 1 10 3c-3 1-5 3-8 3-2 0-3-1-5-1-3 0-5 1-7 1z" fill="#e5384a"/><path d="M34 25l3-3-5 1z" fill="#e5384a"/></svg>
+      <span class="bt"><b>CROW</b><span>Valeting &amp; Detailing</span></span>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#ceramic">Ceramic</a>
+      <a href="#gallery">Work</a>
+      <a href="#book">Book</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+447411565176"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>07411 565176</span></a>
+      <a href="#book" class="btn btn-red">Book now</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><span class="bt"><b>CROW</b></span></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav>
+    <a href="#services" class="mlink">Services</a>
+    <a href="#ceramic" class="mlink">Ceramic</a>
+    <a href="#gallery" class="mlink">Work</a>
+    <a href="#book" class="mlink">Book</a>
+    <a href="tel:+447411565176" class="mlink" style="color:var(--red)">07411 565176</a>
+  </nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <span class="kicker reveal">Mobile · Mansfield + 20 miles</span>
+      <h1 class="reveal">We bring the <em>detail</em> to your driveway.</h1>
+      <p class="lead reveal">Professional mobile car and motorbike valeting and detailing — from a quick refresh to full paint correction and ceramic coating. Fully insured, seven days a week, right outside your door.</p>
+      <div class="hero-cta reveal">
+        <a href="#book" class="btn btn-red">Book your slot →</a>
+        <a href="tel:+447411565176" class="btn btn-ghost">Call or message</a>
+      </div>
+      <div class="hero-meta reveal">
+        <div class="m"><b class="r">★ 32</b><span>5-star Google reviews</span></div>
+        <div class="m"><b>7 days</b><span>a week</span></div>
+        <div class="m"><b>20 mi</b><span>Mansfield radius</span></div>
+        <div class="m"><b>100%</b><span>fully insured</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="urg">
+    <div class="wrap">
+      <span class="ut">⚡ This week's mobile slots are filling up — secure yours before:</span>
+      <div class="cd" id="cd" aria-label="Time left this week">
+        <div class="u"><b id="cdd">0</b><span>days</span></div>
+        <div class="u"><b id="cdh">00</b><span>hrs</span></div>
+        <div class="u"><b id="cdm">00</b><span>min</span></div>
+        <div class="u"><b id="cds">00</b><span>sec</span></div>
+      </div>
+      <a href="#book" class="btn">Grab a slot</a>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">What we do</span>
+        <h2>Mobile detailing, done properly.</h2>
+        <p>Everything comes to you — water, power and products included. Choose the level of care your vehicle needs.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11m-14 0h14m-14 0v6m14-6v6"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></svg></div>
+          <h3>Mini &amp; Full Valets</h3>
+          <p>Exterior wash, wheels and glass through to a full inside-and-out valet that leaves your car showroom-fresh.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12s3-7 9-7 9 7 9 7-3 7-9 7-9-7-9-7z"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+          <h3>Interior Deep Clean</h3>
+          <p>Shampoo, steam and extraction for carpets, seats and trim — pet hair, spills and stubborn grime gone.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.5-4.3 3.7 1.3 5.5L12 19l-5 2.7 1.3-5.5L4 12.5l5.6-.5z"/></svg></div>
+          <h3>Paint Correction &amp; Ceramic</h3>
+          <p>Machine polishing and Gtechniq ceramic coatings for deep gloss and long-term protection that beads and lasts.</p>
+        </article>
+        <article class="svc reveal">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h5l3-6h4M9 8h4l2 3"/></svg></div>
+          <h3>Motorbike Detailing</h3>
+          <p>Specialist cleaning and protection for motorcycles — paint, chrome, alloys and plastics brought back to life.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERAMIC FEATURE -->
+  <section id="ceramic" class="feature">
+    <div class="wrap feat-grid">
+      <div class="feat-img reveal"><img src="assets/hero.jpg" alt="Ceramic coating being applied to a car by Crow Valeting"></div>
+      <div class="reveal">
+        <span class="kicker">Ceramic protection</span>
+        <h2>Gloss that lasts, not just for the weekend.</h2>
+        <p>We finish with professional Gtechniq ceramic coatings — a hard, durable layer that locks in gloss, repels water and dirt, and makes every future wash easier.</p>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Deep, wet-look shine with serious depth</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Hydrophobic — water and grime slide off</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Long-term protection against the elements</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Recent work</span>
+        <h2>Cars &amp; bikes we've transformed.</h2>
+      </div>
+      <div class="gal">
+        <figure class="reveal"><img src="assets/w2.jpg" alt="Interior deep clean result" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w1.jpg" alt="Motorbike detailing result" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/w3.jpg" alt="Motorcycle cleaned and protected" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book" class="book">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Book your slot</span>
+        <h2>Lock in your mobile detail.</h2>
+        <p>Tell us your vehicle and what you're after. We'll confirm your slot and a quote by return — no waiting around.</p>
+      </div>
+      <div class="book-grid">
+        <form class="book-form reveal" id="book-form" novalidate>
+          <div class="formnote" id="formnote">Nice one — your booking request is ready. We'll confirm your slot and quote shortly.</div>
+          <div class="row2">
+            <div class="fld"><label for="n">Name</label><input id="n" name="name" type="text" required placeholder="Your name"></div>
+            <div class="fld"><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="Mobile number"></div>
+          </div>
+          <div class="row2">
+            <div class="fld"><label for="v">Vehicle</label>
+              <select id="v" name="vehicle"><option>Small car</option><option>Medium car</option><option>Large car / 4x4</option><option>Van</option><option>Motorbike</option></select>
+            </div>
+            <div class="fld"><label for="pc">Postcode</label><input id="pc" name="postcode" type="text" placeholder="e.g. NG18"></div>
+          </div>
+          <div class="fld"><label for="s">Service</label>
+            <select id="s" name="service"><option>Mini valet</option><option>Full valet (in &amp; out)</option><option>Interior deep clean</option><option>Paint correction</option><option>Ceramic coating</option><option>Not sure — advise me</option></select>
+          </div>
+          <div class="fld"><label for="m">Anything else?</label><textarea id="m" name="message" rows="3" placeholder="Condition, preferred day…"></textarea></div>
+          <button type="submit" class="btn btn-red" style="width:100%;justify-content:center">Request my slot</button>
+          <p style="text-align:center;margin-top:.8rem;font-size:.84rem;color:var(--muted)">Or message / call <a href="tel:+447411565176" style="color:var(--red)">07411 565176</a></p>
+        </form>
+
+        <div class="book-copy reveal">
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Covering</b><span>Mansfield &amp; up to 20 miles around</span></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><b>Call or message</b><a href="tel:+447411565176">07411 565176</a></div></div>
+          <div class="ci"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div><div><b>Email</b><a href="mailto:brandonleep27@gmail.com">brandonleep27@gmail.com</a></div></div>
+          <div class="slots">
+            <div class="sh">This week's availability</div>
+            <div class="bar"><i></i></div>
+            <p><b style="color:var(--fog)">A few slots left</b> — mobile bookings are first-come, first-served across the week.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <span class="brand"><svg class="logo" viewBox="0 0 48 48" fill="none" style="width:34px;height:34px"><circle cx="24" cy="24" r="23" fill="#131317" stroke="#e5384a" stroke-width="1.5"/><path d="M14 28c4-2 7-6 10-6s6 1 10 3c-3 1-5 3-8 3-2 0-3-1-5-1-3 0-5 1-7 1z" fill="#e5384a"/></svg><span class="bt"><b>CROW</b><span>Valeting &amp; Detailing</span></span></span>
+        <p>Professional mobile car &amp; motorbike valeting and detailing. Mansfield &amp; 20 miles around. Fully insured.</p>
+        <div class="f-social">
+          <a href="https://www.facebook.com/people/Crow-valeting-and-detailing/61566332617293/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="tel:+447411565176" aria-label="Call"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        </div>
+      </div>
+      <div class="f-cols">
+        <div class="f-col"><h5>Services</h5><a href="#services">Valeting</a><a href="#services">Interior clean</a><a href="#ceramic">Ceramic coating</a><a href="#services">Motorbikes</a></div>
+        <div class="f-col"><h5>Area</h5><span>Mansfield</span><span>20-mile radius</span><span>7 days a week</span></div>
+        <div class="f-col"><h5>Book</h5><a href="tel:+447411565176">07411 565176</a><a href="#book">Request a slot</a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Crow Valeting &amp; Detailing. Fully insured.</span>
+      <span>Mansfield, Nottinghamshire</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+
+  // countdown to end of week (Sun 20:00 local)
+  function endOfWeek(){
+    var n=new Date();var d=n.getDay();var daysTo=(7-d)%7; // days until Sunday
+    var e=new Date(n.getFullYear(),n.getMonth(),n.getDate()+daysTo,20,0,0,0);
+    if(e<=n) e=new Date(e.getTime()+7*864e5);
+    return e;
+  }
+  var target=endOfWeek();
+  function pad(x){return (x<10?'0':'')+x}
+  function tick(){
+    var diff=Math.max(0,target-new Date());
+    var s=Math.floor(diff/1000);
+    document.getElementById('cdd').textContent=Math.floor(s/86400);
+    document.getElementById('cdh').textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById('cdm').textContent=pad(Math.floor(s%3600/60));
+    document.getElementById('cds').textContent=pad(s%60);
+    if(diff<=0) target=endOfWeek();
+  }
+  tick();setInterval(tick,1000);
+
+  var form=document.getElementById('book-form');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return;}
+    document.getElementById('formnote').classList.add('on');
+    form.querySelector('button[type="submit"]').textContent='Slot requested — we’ll confirm shortly';
+    document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
